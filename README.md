@@ -1,3 +1,5 @@
+
+
 <h1 align="center">yuran1811 workspace</h1>
 <p align="center" style="font-size:16px"><strong>Configurations for useful apps!</strong></p>
 <p align="center">  
@@ -39,4 +41,5 @@ Make sure you have the following installed or downloaded on your machine:
 ```bash
 git clone --recurse-submodules -j8 https://github.com/yuran1811/yuran-workspace.git
 cd yuran-workspace
+git submodule update --init --recursive
 ```
